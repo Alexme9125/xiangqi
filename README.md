@@ -42,4 +42,4 @@ npm run build
 
 GitHub Actions 也会用 Chromium 检查人机练棋、联机房间和窄屏操作。运行步骤见 [CI 配置](.github/workflows/ci.yml)，覆盖范围见[验收记录](docs/ACCEPTANCE.md)。
 
-[MIT 许可证](LICENSE) · [图标原图](docs/assets/logo.png)
+[GNU GPL v3（仅限第 3 版）](LICENSE) · [图标原图](docs/assets/logo.png)
